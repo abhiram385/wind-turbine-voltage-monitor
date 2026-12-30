@@ -115,7 +115,7 @@ float turbine_voltage = adc_voltage * 21.0f;  // Divider ratio
 ## Setup
 
 1. Clone this repository
-2. Open `wind_turbine_monitor.ino` in Arduino IDE
+2. Open `firmware/wind_turbine_monitor/wind_turbine_monitor.ino` in Arduino IDE
 3. Set credentials:
    ```c
    const char* ssid    = "YOUR_WIFI";
